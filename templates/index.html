@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <!-- 字符集和视口设置，保证中文和响应式 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>多项式曲线拟合（后端计算）</title>
+
+    <!-- 引入外部 CSS 样式文件 -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- 标题 -->
+    <h2>多项式曲线拟合（后端计算）</h2>
+
+    <!-- 工具栏：阶数输入、清除按钮、图例 -->
+    <div class="toolbar">
+        <label>多项式阶数 n = </label>
+        <!-- 阶数输入框，默认值为 3 -->
+        <input type="number" id="degreeInput" value="3" min="0" max="20" step="1">
+
+        <!-- 清除所有点的按钮 -->
+        <button id="clearBtn">🗑️ 清除所有点</button>
+
+        <!-- 图例：数据点与拟合曲线 -->
+        <span class="legend"><span class="dot"></span> 数据点</span>
+        <span class="legend"><span class="dot curve-dot"></span> 拟合曲线</span>
+    </div>
+
+    <!-- 绘图画布，宽度 800px，高度 500px -->
+    <canvas id="plotCanvas" width="800" height="500"></canvas>
+
+    <!-- 提示信息区域 -->
+    <div class="info" id="infoText">
+        点击画布添加点 | 右键点击附近可删除点 | 修改阶数实时更新（后端计算）
+    </div>
+
+    <!-- 多项式方程显示区域 -->
+    <div class="equation" id="equationDisplay"></div>
+
+    <!-- 引入外部 JavaScript 逻辑文件 -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
