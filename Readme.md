@@ -37,8 +37,12 @@
 
 ## 技术原理
 
-**前端：HTML5 Canvas 绘制坐标系，使用 fetch 请求后端 API**
+- 前端：**HTML5 Canvas 绘制坐标系，使用 fetch 请求后端 API**
 
-**后端：Flask 接收点坐标和阶数，构造范德蒙矩阵，调用 numpy.linalg.lstsq 进行最小二乘求解**
+-后端：**Flask 接收点坐标和阶数，构造范德蒙矩阵，调用 numpy.linalg.lstsq 进行最小二乘求解**
 
-坐标自适应：前端根据数据点和曲线范围自动调整显示区域。
+坐标自适应：前端根据数据点和曲线范围自动调整显示区域
+
+## github 
+
+- *https://github.com/skylisxk/polynomial-curve-fitting/tree/main/static*
